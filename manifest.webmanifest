@@ -1,0 +1,13 @@
+{
+  "name": "Fieldnote Calorie Tracker",
+  "short_name": "Fieldnote",
+  "description": "A private, offline-first food, nutrition, and activity tracker.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101210",
+  "theme_color": "#e32636",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
